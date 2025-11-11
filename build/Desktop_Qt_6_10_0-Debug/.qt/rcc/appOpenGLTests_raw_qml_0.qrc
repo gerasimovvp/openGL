@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/OpenGLTests/">
+    <file alias="Main.qml">/home/mrt/Projects/OpenGLTests/Main.qml</file>
+  </qresource>
+</RCC>
+

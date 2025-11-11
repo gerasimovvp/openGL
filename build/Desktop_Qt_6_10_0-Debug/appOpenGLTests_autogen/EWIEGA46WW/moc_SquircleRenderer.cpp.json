@@ -1,0 +1,38 @@
+{
+    "classes": [
+        {
+            "className": "SquircleRenderer",
+            "lineNumber": 10,
+            "object": true,
+            "qualifiedClassName": "SquircleRenderer",
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 21,
+                    "name": "init",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 22,
+                    "name": "paint",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                },
+                {
+                    "access": "protected",
+                    "name": "QOpenGLFunctions"
+                }
+            ]
+        }
+    ],
+    "inputFile": "SquircleRenderer.h",
+    "outputRevision": 69
+}

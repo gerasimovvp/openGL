@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appOpenGLTests_FILE /home/mrt/Projects/OpenGLTests/build/Desktop_Qt_6_10_0-Debug/appOpenGLTests)
+set(__QT_DEPLOY_TARGET_appOpenGLTests_TYPE EXECUTABLE)

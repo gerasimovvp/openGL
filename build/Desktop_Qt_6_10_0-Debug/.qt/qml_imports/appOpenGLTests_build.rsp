@@ -1,0 +1,13 @@
+-rootPath
+/home/mrt/Projects/OpenGLTests
+-cmake-output
+-output-file
+/home/mrt/Projects/OpenGLTests/build/Desktop_Qt_6_10_0-Debug/.qt/qml_imports/appOpenGLTests_build.cmake
+-importPath
+/home/mrt/Projects/OpenGLTests/build/Desktop_Qt_6_10_0-Debug/OpenGLTests
+-importPath
+/home/mrt/Projects/OpenGLTests/build/Desktop_Qt_6_10_0-Debug
+-importPath
+/home/mrt/Qt/6.10.0/gcc_64/qml
+-qrcFiles
+/home/mrt/Projects/OpenGLTests/build/Desktop_Qt_6_10_0-Debug/.qt/rcc/qmake_OpenGLTests.qrc

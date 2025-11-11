@@ -1,0 +1,5 @@
+module OpenGLTests
+typeinfo appOpenGLTests.qmltypes
+prefer :/qt/qml/OpenGLTests/
+depends QtQuick
+
